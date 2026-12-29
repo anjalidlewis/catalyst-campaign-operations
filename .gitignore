@@ -1,11 +1,13 @@
-/index.html
-/training.html
-/combined.js
+/dist/
 .env*
 *.csv
 *.ics
-*.json
 *.sqlite*
 *.pem
+*.local.json
 node_modules/
 __pycache__/
+.DS_Store
+*.log
+*.private.json
+apps/training/media/review*.png
