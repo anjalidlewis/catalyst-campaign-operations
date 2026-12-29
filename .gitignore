@@ -1,0 +1,11 @@
+/index.html
+/training.html
+/combined.js
+.env*
+*.csv
+*.ics
+*.json
+*.sqlite*
+*.pem
+node_modules/
+__pycache__/
